@@ -8,8 +8,8 @@ TechNews is a simple news portal where users can browse and search for articles.
 
 ## Technologies Used
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - Bootstrap
 - PHP
 - MySQL
